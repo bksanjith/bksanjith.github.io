@@ -340,3 +340,10 @@ table.results tr:last-child td { border-bottom: 1px solid var(--rule); }
 #dsm .shots.three .ph img { height: auto; object-fit: contain; }
 @media (max-width: 880px) { #dsm .shots.three { grid-template-columns: minmax(0, 1fr); } }
 #football .shots.one { max-width: 22rem; }
+
+/* contact: phone as the main way, message chips */
+.ways li.main-way a.v.sans { font-size: clamp(1.35rem, 2.6vw, 1.75rem); }
+.chips { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.chip { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.55rem 0.95rem; border: 1px solid var(--rule); border-radius: 999px; color: var(--stone); font-size: 0.98rem; text-decoration: none; transition: color .2s, border-color .2s; }
+.chip svg { width: 1.05rem; height: 1.05rem; fill: currentColor; flex: none; }
+.chip:hover, .chip:focus-visible { color: var(--sand); border-color: var(--sand); }
