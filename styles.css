@@ -75,7 +75,7 @@ ul, ol { padding: 0; list-style: none; }
 .about { display: grid; grid-template-columns: minmax(0, 38rem) 14rem; gap: 3.5rem; align-items: start; }
 .prose p { max-width: 38rem; }
 .prose p + p { margin-top: 1.25rem; }
-.about figure img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+.about figure img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; }
 
 /* experience */
 .roles li { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 0 1.75rem; padding: 1.9rem 0; border-top: 1px solid var(--rule); }
