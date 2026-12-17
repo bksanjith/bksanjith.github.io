@@ -35,7 +35,7 @@
       <p class="lede">Converted a battery-powered drip watering unit to solar, in a 3D-printed rainproof case that hangs from a branch.</p>
       <dl class="specs"><div><dt>Type</dt><dd>Retrofit</dd></div><div><dt>Panel</dt><dd>6 V, 1 W</dd></div><div><dt>Enclosure</dt><dd>Printed PLA</dd></div><div><dt>Status</dt><dd>Working</dd></div></dl>
       <div class="case">
-  <div class="lead-pic"><div class="shot"><img src="solar-watering.jpg" alt="Solar watering retrofit" data-opt onerror="__rm(this)"></div></div>
+  <div class="lead-pic"><div class="shot"><img src="solar-watering.jpg" alt="The solar watering retrofit, a 3D printed housing with a solar panel on top and a timer display on the front" data-opt onerror="__rm(this)"></div></div>
 <section class="section"><h2>The problem</h2><div class="prose"><p>I bought an automatic drip watering system online. It ran on a 3.7 V battery that lasted up to two months between charges, so someone had to remember to take it down and charge it. I wanted it to look after itself.</p></div></section>
 <section class="section"><h2>The build</h2><div class="prose"><ul class="plain">
 <li><strong>Power:</strong> 6 V 1 W solar panel feeding a PWM charge controller and a rechargeable lithium cell</li>
@@ -45,6 +45,7 @@
 </ul>
 </div></section>
 <section class="section"><h2>What went wrong</h2><div class="prose"><p>My first battery, a small 400 mAh cell, cut out as soon as the pump started. The pump pulls about 1.27 A, roughly three times the cell's rated capacity, and the cell could not supply current that fast. The motor tested fine on its own, so the fault was the power source.</p>
+<div class="shots poster"><figure class="ph"><img src="solar-watering-circuit.jpg" alt="The solar panel wired to a charging board and the 400 mAh battery" loading="lazy" data-opt onerror="__rm(this)"><figcaption>The charging board and the 400 mAh cell that cut out when the pump started</figcaption></figure></div>
 <p>Lesson: <strong>size a battery for peak current, not just total energy.</strong> A cell can hold enough charge for the day and still be unable to deliver it fast enough.</p></div></section>
 
 
